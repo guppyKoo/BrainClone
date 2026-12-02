@@ -3,7 +3,7 @@ title: Now — 현재 스냅샷
 area: profile
 tags: [now, 스냅샷, 진행중]
 created: 2026-08-03
-updated: 2026-10-06
+updated: 2026-12-02
 last_review: 2026-10-06
 status: confirmed
 ---
@@ -92,6 +92,9 @@ status: confirmed
     프롬프트·모델·검색 변경의 회귀 비교를 우선한다. 자동화 테스트와 운영 관측은 이를 지지하는 기반이다.
 - **Bulk Mail**: **종료** (2026-10-06 확인). 마지막 작업은 v1.1.x macOS ad-hoc 코드사이닝(`fix/adhoc-signing`)
 - **스마트팜 (구상)**: 라즈베리파이 기반 사이드 프로젝트 고안 중 (2026-10-06 추가)
+  - 2026-10-08: 대상을 **테라리움 안 상추**로 구체화. LLM은 농장주(목표값·진단), 코드는 반사신경(제어·안전)으로 분업.
+    로그는 원본 + **식물이 1인칭으로 남기는 일기** 2층 → [[2026-10-08-smartfarm-control-split]]
+  - 별건: 집에서 나한송(Podocarpus, IKEA) 재배 시작. 집 채광이 나빠 식물등 필요
 - **Cascade delete 재설계 (탐색 중)**: 선택지 비교와 결정 표는 [[mongodb-cascade-strategies]].
   현재 기본 추천은 다중 문서 트랜잭션, 아직 변경 없음. 제약: 앱이 한 서버에서 다중 인스턴스로 동작
 
@@ -120,6 +123,8 @@ status: confirmed
   산문 연습 루틴(필사 + 주간 퇴고 + 낭독) 진행 중 → [[writing|interest/hobbies/writing.md]]
 - **인문학 모임**: 4인 월간 모임의 영화 큐레이터. 현재 블록은 두 달에 걸쳐 두 편 —
   *사랑도 통역이 되나요*(구도) → *서브스턴스*(사운드), 한 세션에서 토론 → [[humanities|interest/hobbies/humanities.md]]
+- **Sherlock (추리게임 제작)**: 세림테크 사건을 조사하는 한국어 텍스트 추리게임. 2026-12-02 구현 계획·진행 규칙·대본 작성,
+  이미지 51장 추가. 화면·엔진은 구현 전 → [[sherlock]], 구조 판단은 [[2026-12-02-sherlock-game-structure]]
 - **밴드**: 자작곡 쓰기 **보류** (2026-10-06)
 - **운동**: 주 6일 헬스 루틴 유지
 
@@ -164,6 +169,8 @@ status: confirmed
 
 ## 변경 이력
 
+- 2026-12-02: Sherlock 추리게임 프로젝트 등록 — 개요 문서와 구조 결정 문서 신설
+- 2026-10-08: 스마트팜 구상 구체화(테라리움 상추, 제어 분업, 식물 일기) — 결정 문서 1건 신설
 - 2026-10-06: 상태 일괄 갱신 — Edu Vibe 시연 종료·배포 완료, LLM eval 중단, edu-core 잔여 종료,
   INOS 머지 완료·LLM 고도화 보류, Bulk Mail 종료, 밴드 자작곡 보류. 커리어(AX Engineer 전환 고민)·스마트팜 구상 추가
 - 2026-10-06: 월간 리뷰. 저널 백로그 6건 소진 — decisions 2건(`edu-vibe-eval-extractor-only`,

@@ -3,7 +3,7 @@
 guppy의 뇌를 복제하는 개인 지식베이스. 규칙 & OKF 명세: [CLAUDE.md](CLAUDE.md) (= [AGENTS.md](AGENTS.md)).
 **AI는 어떤 작업이든 이 파일과 [now.md](now.md)를 먼저 읽는다.**
 
-> 마지막 갱신: 2026-10-06 · 대부분의 문서가 `draft` 상태 — 검토 후 `confirmed`로 승격 필요
+> 마지막 갱신: 2026-12-02 · 대부분의 문서가 `draft` 상태 — 검토 후 `confirmed`로 승격 필요
 > 경계: **개발 관련은 전부 `developer/`**, `profile/`·`interest/`는 비개발 영역, `idea/`는 미착수 구상
 > 언어: 모든 문서 한국어 (CLAUDE.md §0 참조)
 
@@ -34,6 +34,8 @@ guppy의 뇌를 복제하는 개인 지식베이스. 규칙 & OKF 명세: [CLAUD
   - [2026-09-16-edu-vibe-eval-gate-reporting.md](decisions/2026-09-16-edu-vibe-eval-gate-reporting.md) — 검증 가능한 R이 없는 턴과 실행 불가 0점을 품질 그래프에서 분리
   - [2026-09-16-edu-vibe-eval-extractor-only.md](decisions/2026-09-16-edu-vibe-eval-extractor-only.md) — M/Judge 단계 제거, LLM은 닫힌 R 추출만. S는 코드가 계산 (09-15 문서 Step2를 **대체**)
   - [2026-09-16-edu-vibe-eval-instrument-contract.md](decisions/2026-09-16-edu-vibe-eval-instrument-contract.md) — eval 산출물을 품질 판단이 아닌 계측값으로 좁히고 Extractor 계약을 코드로 강제. 변경 범위는 `changeScope`로 명시 선언
+  - [2026-10-08-smartfarm-control-split.md](decisions/2026-10-08-smartfarm-control-split.md) — 스마트팜(테라리움 상추): LLM은 목표값·진단, 코드는 제어·안전. 로그는 원본 + 식물 1인칭 일기 2층 (LLM 직접 조작 기각)
+  - [2026-12-02-sherlock-game-structure.md](decisions/2026-12-02-sherlock-game-structure.md) — Sherlock 추리게임: 규칙은 데이터, 엔진은 순수 함수, 대본은 정적 (LLM 실시간 심문·화면 테스트 기각)
 
 ## 💡 Idea — 아직 만들지 않은 것 (공모전·해커톤 구상)
 
@@ -60,6 +62,7 @@ guppy의 뇌를 복제하는 개인 지식베이스. 규칙 & OKF 명세: [CLAUD
     - [crack-storychat.md](interest/hobbies/red-envelope/crack-storychat.md) — 크랙 스토리챗 버전 (동일 페르소나·엔딩, 포맷만 변환)
   - [ghost-pokemon/](interest/hobbies/ghost-pokemon/) — 귀신 포켓몬: 원한 상성으로 귀신과 계약해 싸우는 다크 사상극 세계관 (소설/게임)
     - [setting.md](interest/hobbies/ghost-pokemon/setting.md) — 세계관 설정집 (컨셉·주인공·가문 배경·계약 시스템·하지메·메인 플롯)
+  - [sherlock.md](interest/hobbies/sherlock.md) — Sherlock: 세림테크 사건을 조사하는 한국어 텍스트 추리게임 제작 (증거 40건·7장·엔딩 6종)
   - [fitness.md](interest/hobbies/fitness.md) — 운동 루틴
   - [food.md](interest/hobbies/food.md) — 음식과 미식 취향 (노포 판별 기준)
 - [persona/](interest/persona/) — 캐릭터·페르소나 설정
