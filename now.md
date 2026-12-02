@@ -108,8 +108,7 @@ status: confirmed
   - 2026-10-08: 대상을 **테라리움 안 상추**로 구체화. LLM은 농장주(목표값·진단), 코드는 반사신경(제어·안전)으로 분업.
     로그는 원본 + **식물이 1인칭으로 남기는 일기** 2층 → [[2026-10-08-smartfarm-control-split]]
   - 별건: 집에서 나한송(Podocarpus, IKEA) 재배 시작. 집 채광이 나빠 식물등 필요
-- **Cascade delete 재설계 (탐색 중)**: 선택지 비교와 결정 표는 [[mongodb-cascade-strategies]].
-  현재 기본 추천은 다중 문서 트랜잭션, 아직 변경 없음. 제약: 앱이 한 서버에서 다중 인스턴스로 동작
+- **Cascade delete 재설계**: **폐기** (2026-12-02 사용자 결정). 8월부터 탐색만 하고 변경은 없었다. 선택지 비교는 [[mongodb-cascade-strategies]]에 남아 있다
 
 ### 커리어
 
@@ -142,7 +141,6 @@ status: confirmed
 ## 파고 있는 것
 
 - AI 에이전트 워크플로 (Claude Code hooks, skills, 멀티 에이전트) → [[interest|developer/interest]]
-- MongoDB Change Streams / CDC → [[mongodb-cascade-strategies]]
 - Flutter — 학습 단계, 모바일까지 커버하는 것이 나중의 목표 (Playwright는 2026-10-06 stack으로 승격)
 - 투자 & 거시경제 → [[investing|interest/topics/investing.md]]
 
@@ -161,11 +159,6 @@ status: confirmed
 - `idea/service/`의 3개 아이디어는 각각 **어느 공모전·해커톤을 대상으로 한 것인가?**
   마감일이 있으면 진행 중으로 승격 필요
   · 등록: 2026-09-01
-- Cascade 재설계: **레거시 Kafka 토픽을 같은 서비스가 소비하는가, 다른 서비스가 소비하는가?**
-  같은 서비스면 Kafka 제거, 다른 서비스면 유지하고 Outbox 추가
-  · 물어봄: 2026-08-14 ×2, 2026-12-02 ×3
-- Cascade 재설계: MongoDB 배포가 레플리카셋인가? 트랜잭션 사용 가능 여부가 여기서 갈림
-  · 물어봄: 2026-08-14 ×1
 - `profile/personality.md`의 **약점** 섹션이 비어 있음 (CLAUDE.md §1 빈 섹션 규칙)
   · 등록: 2026-09-01
 - `now.md`의 **이번 분기 우선순위** 섹션이 비어 있음
@@ -186,6 +179,7 @@ status: confirmed
 
 ## 변경 이력
 
+- 2026-12-02: Cascade delete 재설계 스레드 폐기 — 미해결 질문 2건(Kafka 소비 주체, 레플리카셋 여부)을 3회 무응답 규칙에 따라 물은 뒤 삭제
 - 2026-12-02: 월간 리뷰. 9월 중순 이후 주력이던 **DLAI가 통째로 빠져 있어** git 이력과 작업 메모로 소급 — 포트폴리오 1, 결정 1, 스니펫 2 신설,
   stack·tendency 갱신. pgvector 백로그를 결정 문서로 승격, 스마트팜 결정 confirmed. 빈 섹션 2곳과 질문 2건을 큐에 등록
 - 2026-12-02: Sherlock 추리게임 프로젝트 등록 — 개요 문서와 구조 결정 문서 신설
