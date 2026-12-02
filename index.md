@@ -3,7 +3,7 @@
 guppy의 뇌를 복제하는 개인 지식베이스. 규칙 & OKF 명세: [CLAUDE.md](CLAUDE.md) (= [AGENTS.md](AGENTS.md)).
 **AI는 어떤 작업이든 이 파일과 [now.md](now.md)를 먼저 읽는다.**
 
-> 마지막 갱신: 2026-12-02 · 대부분의 문서가 `draft` 상태 — 검토 후 `confirmed`로 승격 필요
+> 마지막 갱신: 2026-12-02 · 2026-12-02 월간 리뷰에서 추가한 문서 6건이 `draft`
 > 경계: **개발 관련은 전부 `developer/`**, `profile/`·`interest/`는 비개발 영역, `idea/`는 미착수 구상
 > 언어: 모든 문서 한국어 (CLAUDE.md §0 참조)
 
@@ -35,6 +35,8 @@ guppy의 뇌를 복제하는 개인 지식베이스. 규칙 & OKF 명세: [CLAUD
   - [2026-09-16-edu-vibe-eval-extractor-only.md](decisions/2026-09-16-edu-vibe-eval-extractor-only.md) — M/Judge 단계 제거, LLM은 닫힌 R 추출만. S는 코드가 계산 (09-15 문서 Step2를 **대체**)
   - [2026-09-16-edu-vibe-eval-instrument-contract.md](decisions/2026-09-16-edu-vibe-eval-instrument-contract.md) — eval 산출물을 품질 판단이 아닌 계측값으로 좁히고 Extractor 계약을 코드로 강제. 변경 범위는 `changeScope`로 명시 선언
   - [2026-10-08-smartfarm-control-split.md](decisions/2026-10-08-smartfarm-control-split.md) — 스마트팜(테라리움 상추): LLM은 목표값·진단, 코드는 제어·안전. 로그는 원본 + 식물 1인칭 일기 2층 (LLM 직접 조작 기각)
+  - [2026-12-02-inos-pgvector-removal.md](decisions/2026-12-02-inos-pgvector-removal.md) — INOS에서 pgvector 제거: 채울 데이터가 없는 인프라 (백로그 승격)
+  - [2026-12-02-dlai-notice-notification-design.md](decisions/2026-12-02-dlai-notice-notification-design.md) — DLAI 공지·알림 판단 8건 소급 (조회 시 생성 알림, 공용 컬렉션, TTL 컬렉션, presigned 업로드)
   - [2026-12-02-sherlock-game-structure.md](decisions/2026-12-02-sherlock-game-structure.md) — Sherlock 추리게임: 규칙은 데이터, 엔진은 순수 함수, 대본은 정적 (LLM 실시간 심문·화면 테스트 기각)
 
 ## 💡 Idea — 아직 만들지 않은 것 (공모전·해커톤 구상)
@@ -94,6 +96,8 @@ guppy의 뇌를 복제하는 개인 지식베이스. 규칙 & OKF 명세: [CLAUD
   - [mongo-migration-safety.md](developer/snippets/mongo-migration-safety.md) — migrate-mongo로 안전하게 데이터를 옮기는 규칙 (부분 인덱스, 이관 순서, 재실행 안전)
   - [figma-design-implementation.md](developer/snippets/figma-design-implementation.md) — 시안을 코드로 옮길 때 어긋나는 지점과 CDP 브라우저 실측
   - [notion-jira-reference-links.md](developer/snippets/notion-jira-reference-links.md) — 노션·피그마·Jira를 코드에서 참조할 때 깨진 것들
+  - [dlai-spring-multitenant-pitfalls.md](developer/snippets/dlai-spring-multitenant-pitfalls.md) — Spring Boot 멀티테넌트 함정: Docker 29 Testcontainers, 빈 이름 충돌, 슬라이스 테스트가 못 잡는 500, NCP 체크섬, 공용 서킷
+  - [dlai-front-e2e-pitfalls.md](developer/snippets/dlai-front-e2e-pitfalls.md) — KRDS Calendar·header, 조회 시 생성 알림의 캐시, 빌드본 e2e, QA 시트를 e2e로 옮기는 규칙
   - [korean-text-wrapping.md](developer/snippets/korean-text-wrapping.md) — `break-keep`이 공백 없는 한글을 넘치게 만드는 이유와 세 속성 해법
   - [google-fonts-korean-subset.md](developer/snippets/google-fonts-korean-subset.md) — 한글 웹폰트 30벌을 `text=` 서브셋 + `unicode-range` 병합으로 증분 로딩
 
@@ -101,6 +105,7 @@ guppy의 뇌를 복제하는 개인 지식베이스. 규칙 & OKF 명세: [CLAUD
 
 - [resume.md](career/resume.md) — 이력 기본 정보, 커리어 요약
 - [portfolio/](career/portfolio/) — 프로젝트별 성과
+  - [digital-learning-ai.md](career/portfolio/digital-learning-ai.md) — DLAI: 공공 AI 학습 서비스(Spring Boot·eGovFrame + React FSD)의 공지·알림·관리자 영역 (2026-09 ~, 현재 주력)
   - [edu-vibe.md](career/portfolio/edu-vibe.md) — Edu Vibe: K-12 바이브코딩 실습·학습관리 플랫폼 (아키텍처 설계 + 양쪽 레포 구현)
   - [edu-ai-course.md](career/portfolio/edu-ai-course.md) — goorm AI 맞춤형 교육 플랫폼 (구 `new-edu`)
   - [inos.md](career/portfolio/inos.md) — INOS (인문학 모임 플랫폼)

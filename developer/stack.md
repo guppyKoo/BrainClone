@@ -1,9 +1,9 @@
 ---
 title: 기술 스택 & 숙련도
 area: developer
-tags: [stack, JavaScript, TypeScript, React, Node.js, Express, oRPC, Electron, NestJS]
+tags: [stack, JavaScript, TypeScript, React, Node.js, Express, oRPC, Electron, NestJS, Java, Spring Boot]
 created: 2026-08-03
-updated: 2026-10-06
+updated: 2026-12-02
 status: confirmed
 ---
 
@@ -23,6 +23,8 @@ status: confirmed
 | **NestJS + Fastify** | INOS server/ai-server — SSE 스트리밍 포함 |
 | **Prisma + PostgreSQL** | INOS — 모노레포 공유 스키마. pgvector는 써봤지만 오버엔지니어링이라 제거 (추천 시스템 구현 시 재도입 검토) |
 | **NestJS + Express + Mongoose/MongoDB** | Edu Vibe 서버 (2026-08) — 전역 `ValidationPipe`/`ClassSerializerInterceptor` 방어, 리포지토리 레이어, `migrate-mongo` 마이그레이션. 함정: [[nestjs-mongoose-pitfalls]] |
+| **Java 21 + Spring Boot 3.5 (eGovFrame 5.0) + MongoDB** | goorm [[digital-learning-ai]] 서버 (2026-09 ~). Gradle 멀티모듈, 테넌트 접두사 컬렉션, MongoDB 트랜잭션·TTL 인덱스, Resilience4j 서킷, Testcontainers·WireMock 통합 테스트. 공지·알림·관리자 영역을 맡았고 아키텍처 전체를 설계한 것은 아니다. 함정: [[dlai-spring-multitenant-pitfalls]] (2026-12-02 git 이력에서 소급, 추론) |
+| **React 19 + react-router 8 + Feature-Sliced Design** | goorm [[digital-learning-ai]] 사이트 (2026-09 ~). 층간 import를 ESLint·dependency-cruiser가 강제하는 FSD 6층, OpenAPI 타입 생성 + zod 런타임 검증, 생성 타입에 묶인 MSW, Zustand, KRDS 디자인 시스템. 함정: [[dlai-front-e2e-pitfalls]] (추론) |
 | **Express 5 + oRPC + Inversify + Mongoose** | goorm `edu-ai-course` — Zod/oRPC 계약 공유, feature별 router/service/module, DI container, MongoDB 트랜잭션. 구조: [[edu-ai-course-architecture]] |
 
 ## 실무 도메인 전문 영역
@@ -45,6 +47,7 @@ status: confirmed
 - nodemailer, OpenAI API (Images, 스트리밍)
 - **Playwright**: Edu Vibe LLM eval에서 생성 HTML을 브라우저로 실행·관측 (시계·타임존 고정 `addInitScript`,
   `<select>` 조작 등) → [[2026-09-16-edu-vibe-eval-instrument-contract]]. 2026-10-06 interest에서 승격
+  - 2026-11 [[digital-learning-ai]]에서는 **QA 시트의 TC를 그대로 e2e로 옮기는** 용도로 썼다. TC 한 건이 테스트 하나, 단언은 시트의 기대 결과 그대로, 통과하지 못하는 TC는 분류 태그로 남긴다 → [[dlai-front-e2e-pitfalls]]
 - **Appsmith**: 회사에서 사내 도구용으로 사용 중 (JSONForm 위젯, API body 직렬화 이슈 경험). 2026-10-06 interest에서 승격
 - Claude Code 파워 유저 — skill/agent/hook/MCP를 대규모로 운용
 - 배포/인프라: EKS 기반 Kubernetes, Jenkins 파이프라인. ArgoCD, Vault, Istio(HTTPRoute), Elastic APM도 사용하지만
@@ -68,8 +71,8 @@ status: confirmed
   나중에 추천 시스템을 구현할 때 다시 추가할 수 있다. RAG 파이프라인을 구축하거나
   검색 품질·성능을 최적화한 경험은 없다.
 - **Python**: 코딩 테스트 풀이 경험이 많다. 프로덕션 AI/Data 애플리케이션 개발 경험으로 보기는 어렵다.
-- **JVM**: Java를 학교 수업에서 사용한 정도이며 실무 경험은 많지 않다. NestJS의 모듈·DI·데코레이터 기반
-  구조 경험을 Spring 학습의 기반으로 활용할 수 있다.
+- **JVM**: 2026-09부터 [[digital-learning-ai]]에서 Java 21 + Spring Boot를 실무로 쓰고 있다 (2026-12-02 갱신, git 이력 근거).
+  그 전까지는 학교 수업 수준이었다. 정해진 구조와 컨벤션 안에서 기능 모듈을 만든 경험이고, Spring 서버를 처음부터 설계하거나 JVM을 튜닝한 경험은 아니다.
 - **Airflow**: 사용 경험이 없다.
 - **핀테크**: 결제·송금 등 핀테크 도메인 경험과 지식이 아직 부족하다.
 
@@ -81,6 +84,7 @@ status: confirmed
 
 ## 변경 이력
 
+- 2026-12-02: 월간 리뷰. DLAI에서 쓴 Java/Spring Boot와 FSD 프론트 스택을 코어에 추가, JVM 경험 경계 갱신, Playwright에 시트 기반 e2e 용도 추가. git 이력에서 소급한 내용이라 해당 행에 (추론) 표시
 - 2026-10-06: Playwright·Appsmith를 [[interest]]에서 승격 (사용자 확인)
 - 2026-10-06: confirmed 승격. mist-blocks-react(추론) 제거, pgvector를 "사용 후 오버엔지니어링으로 제거"로 정정,
   배포 스택(ArgoCD·Vault·Istio·APM)을 "구축된 플랫폼 위 사용" 수준으로 명시

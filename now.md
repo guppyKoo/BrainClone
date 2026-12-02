@@ -4,7 +4,7 @@ area: profile
 tags: [now, 스냅샷, 진행중]
 created: 2026-08-03
 updated: 2026-12-02
-last_review: 2026-10-06
+last_review: 2026-12-02
 status: confirmed
 ---
 
@@ -13,7 +13,7 @@ status: confirmed
 > 현재 상태 스냅샷. AI는 어떤 작업이든 `index.md`와 이 파일을 먼저 읽는다.
 > 갱신 빈도 최상 — 과거 상태는 git 이력에 있다.
 
-마지막 갱신: 2026-10-06
+마지막 갱신: 2026-12-02
 
 ## 진행 중
 
@@ -23,7 +23,16 @@ status: confirmed
   `idea/`, `interest/persona/` 신설, 포트폴리오 6건·스니펫 4건 추가. `AGENTS.md` 별칭 생성
   - 다음: `decisions/` 최초 생성, draft → confirmed 승격, 빈 섹션 채우기
   - 큰 그림은 [[second-brain]] 개념 — 최우선 요구사항은 폰/회사 머신/집 머신이 **하나의** 지식베이스를 공유하는 것
-- **회사(goorm) — Edu Vibe**: 현재 주력. 두 레포 소유(`edu-vibe-front`, `edu-vibe-server`).
+- **회사(goorm) — Digital Learning AI (DLAI)**: **현재 주력** (2026-09-17 ~). 공공 AI 학습 서비스.
+  서버는 Java 21 + Spring Boot 3.5(eGovFrame 5.0) + MongoDB, 사이트는 React 19 + FSD + KRDS.
+  공지·알림센터·관리자 활동 기록·AI 비용과 예산 알림을 서버와 화면 양쪽에서 맡았다 → [[digital-learning-ai]]
+  - 2026-11-24 ~ 27: QA 시트 TC를 Playwright e2e로 옮기는 작업. 이틀 사이 앱 결함 여러 건을 잡았다 → [[dlai-front-e2e-pitfalls]]
+  - 2026-12-02: 개인정보 정책 반영(작성자·답변자 이름 저장과 노출 제거). 사이트 쪽 문의 답변자 이름 건은 브랜치에서 진행 중
+  - 열려 있는 것(작업 메모 기준, 최신 상태는 미확인): 관리자 로그 누락분은 구현·테스트를 마치고 커밋 없이 보류(11-20),
+    공지 "항상 게시" 플래그 안은 보류(10-20)
+  - 판단 기록은 [[2026-12-02-dlai-notice-notification-design]], 서버 함정은 [[dlai-spring-multitenant-pitfalls]]
+  - (이 항목은 2026-12-02 Claude가 git 이력과 작업 메모에서 소급했다)
+- **회사(goorm) — Edu Vibe**: 2026-09-17 시연·배포 이후 두 레포 모두 커밋 없음 (2026-12-02 git 확인). 아래는 2026-10-06 기준 상태다. 두 레포 소유(`edu-vibe-front`, `edu-vibe-server`).
   **아키텍처를 내가 설계했고, MVP 단계지만 이 구조 그대로 정식 서비스로 올라간다.**
   결정·기각 근거는 [[2026-09-09-edu-vibe-architecture]], 성과 서사는 [[edu-vibe]]
   - 서버: NestJS 11 (**Express** 어댑터) + MongoDB + **Mongoose** + `migrate-mongo`
@@ -73,6 +82,10 @@ status: confirmed
   공개 기간 검증 정책 확정. 배경은 [[edu-lecture-v2-editor-schema]],
   [[edu-lesson-period-contract]], [[2026-09-02-lesson-period-policy]]
   - 잔여 작업(v1 `lesson.edit.multi`의 `time_set` 쓰기 누락 PR, 레거시 2,594건 마이그레이션) **종료** (2026-10-06 확인)
+  - 2026-11-02 ~ 03: 이전 버전 내 강의실에서 수강 중 강좌가 12개만 보이던 문제 수정, 푸터 패밀리 서비스 정리. 그 밖에는 DLAI로 옮겨 가 조용하다
+- **회사(goorm) — goorm-auth**: 2026-11-30 중소기업 대시보드 노출 강좌 2개 추가
+- **Sherlock (추리게임 제작)**: 한국어 텍스트 추리게임. 2026-12-02 구현 계획·진행 규칙·대본 작성, 이미지 51장 추가.
+  화면과 엔진은 구현 전 → [[sherlock]], [[2026-12-02-sherlock-game-structure]]
 - **INOS**: 인문학 모임 플랫폼 + Electron 데스크톱 래핑. 상세는 [[inos]].
   `yunchan312/INOS`의 PR(#16 등) **`master` 머지 완료** (2026-10-06 확인).
   **LLM 고도화(발제문 eval·슬롯 스키마)는 보류** → [[2026-09-09-inos-eval-before-slot-schema]]
@@ -123,8 +136,6 @@ status: confirmed
   산문 연습 루틴(필사 + 주간 퇴고 + 낭독) 진행 중 → [[writing|interest/hobbies/writing.md]]
 - **인문학 모임**: 4인 월간 모임의 영화 큐레이터. 현재 블록은 두 달에 걸쳐 두 편 —
   *사랑도 통역이 되나요*(구도) → *서브스턴스*(사운드), 한 세션에서 토론 → [[humanities|interest/hobbies/humanities.md]]
-- **Sherlock (추리게임 제작)**: 세림테크 사건을 조사하는 한국어 텍스트 추리게임. 2026-12-02 구현 계획·진행 규칙·대본 작성,
-  이미지 51장 추가. 화면·엔진은 구현 전 → [[sherlock]], 구조 판단은 [[2026-12-02-sherlock-game-structure]]
 - **밴드**: 자작곡 쓰기 **보류** (2026-10-06)
 - **운동**: 주 6일 헬스 루틴 유지
 
@@ -144,9 +155,6 @@ status: confirmed
   trace로 전달되지 않는다. 누적 메시지 prefix로 6개 대화 체인은 복원할 수 있지만 실제 사용자 간
   귀속은 복원 불가능하다. (오늘 기록 상한 도달 → 다음 트리거일에 `decisions/`로 승격)
   · 2026-10-06 리뷰: 사용자 판단으로 **보류**. 라우팅(snippets vs decisions) 미정
-- 2026-10-06: INOS에서 pgvector를 도입했다가 **오버엔지니어링이라 판단해 제거**. 추천 시스템 구현 시
-  재도입 검토. (기각 트리거. 근거는 [[inos]] 포트폴리오에 이미 있음 — 추천 기능용이었으나 채울 데이터를
-  모을 현실적 방법이 없어 커밋 `5625f44`에서 제거. 다음 트리거일에 `decisions/`로 승격)
 
 ## 미해결 질문 (AI가 물어볼 것)
 
@@ -155,7 +163,7 @@ status: confirmed
   · 등록: 2026-09-01
 - Cascade 재설계: **레거시 Kafka 토픽을 같은 서비스가 소비하는가, 다른 서비스가 소비하는가?**
   같은 서비스면 Kafka 제거, 다른 서비스면 유지하고 Outbox 추가
-  · 물어봄: 2026-08-14 ×2
+  · 물어봄: 2026-08-14 ×2, 2026-12-02 ×3
 - Cascade 재설계: MongoDB 배포가 레플리카셋인가? 트랜잭션 사용 가능 여부가 여기서 갈림
   · 물어봄: 2026-08-14 ×1
 - `profile/personality.md`의 **약점** 섹션이 비어 있음 (CLAUDE.md §1 빈 섹션 규칙)
@@ -165,10 +173,21 @@ status: confirmed
 - CLAUDE.md §2 라우팅 테이블에 **`idea/`와 `interest/persona/`가 없음** — 명세와 실제 구조 불일치
   · 등록: 2026-09-01
 
+- `profile/values.md`의 **삶과 일의 우선순위** 섹션이 비어 있음
+  · 등록: 2026-12-02
+- `interest/wishlist.md`의 **사고 싶은 것 / 읽고 싶은 책** 섹션이 비어 있음
+  · 등록: 2026-12-02
+- [[digital-learning-ai]] 포트폴리오: 발주 기관과 연동 시스템 이름을 **이력서·면접에서 어디까지 말해도 되는가?**
+  · 등록: 2026-12-02
+- Sherlock은 취미로 분류했는데(`interest/hobbies/`), 공개·출품 계획이 있는가? 있으면 `idea/` 또는 포트폴리오로 연결
+  · 등록: 2026-12-02
+
 ## 이번 분기 우선순위
 
 ## 변경 이력
 
+- 2026-12-02: 월간 리뷰. 9월 중순 이후 주력이던 **DLAI가 통째로 빠져 있어** git 이력과 작업 메모로 소급 — 포트폴리오 1, 결정 1, 스니펫 2 신설,
+  stack·tendency 갱신. pgvector 백로그를 결정 문서로 승격, 스마트팜 결정 confirmed. 빈 섹션 2곳과 질문 2건을 큐에 등록
 - 2026-12-02: Sherlock 추리게임 프로젝트 등록 — 개요 문서와 구조 결정 문서 신설
 - 2026-10-08: 스마트팜 구상 구체화(테라리움 상추, 제어 분업, 식물 일기) — 결정 문서 1건 신설
 - 2026-10-06: 상태 일괄 갱신 — Edu Vibe 시연 종료·배포 완료, LLM eval 중단, edu-core 잔여 종료,
